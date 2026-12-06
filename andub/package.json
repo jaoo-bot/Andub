@@ -1,0 +1,14 @@
+{
+  "name": "andub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Andub: curadoria afetiva de filmes, series e livros",
+  "scripts": {
+    "dev": "vercel dev",
+    "test": "node tests/smoke.mjs && node tests/api.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
